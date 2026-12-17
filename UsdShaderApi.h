@@ -5,7 +5,7 @@
 
 #include "pxr/pxr.h"
 
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
 #include "pxr/usd/sdr/debugCodes.h"
 #include "pxr/usd/sdr/discoveryPlugin.h"
 #include "pxr/usd/sdr/parserPlugin.h"
@@ -21,7 +21,7 @@ PXR_NAMESPACE_OPEN_SCOPE
 
 namespace MoonrayUsdShaderApi {
 
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
 using DiscoveryPlugin = SdrDiscoveryPlugin;
 using DiscoveryPluginContext = SdrDiscoveryPluginContext;
 using Identifier = SdrIdentifier;
@@ -57,7 +57,7 @@ using Version = NdrVersion;
 
 PXR_NAMESPACE_CLOSE_SCOPE
 
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
 #define MOONRAY_REGISTER_DISCOVERY_PLUGIN SDR_REGISTER_DISCOVERY_PLUGIN
 #define MOONRAY_REGISTER_PARSER_PLUGIN SDR_REGISTER_PARSER_PLUGIN
 #define MOONRAY_SHADER_DISCOVERY_DEBUG SDR_DISCOVERY
