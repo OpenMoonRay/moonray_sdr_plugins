@@ -17,7 +17,7 @@ public:
 
     ~MoonrayParserPlugin() override = default;
 
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
     MoonrayUsdShaderApi::NodeUniquePtr ParseShaderNode(
         const MoonrayUsdShaderApi::NodeDiscoveryResult& discoveryResult) override;
 #else

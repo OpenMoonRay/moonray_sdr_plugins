@@ -33,7 +33,7 @@ TfToken nullSceneObjectPtr;
 MoonrayUsdShaderApi::NodeUniquePtr
 getInvalidNode(const MoonrayUsdShaderApi::NodeDiscoveryResult& discoveryResult)
 {
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
     return MoonrayUsdShaderApi::ParserPlugin::GetInvalidShaderNode(discoveryResult);
 #else
     return MoonrayUsdShaderApi::ParserPlugin::GetInvalidNode(discoveryResult);
@@ -384,7 +384,7 @@ MoonrayParserPlugin::GetSourceType() const
     return _tokens->sourceType;
 }
 
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
 MoonrayUsdShaderApi::NodeUniquePtr
 MoonrayParserPlugin::ParseShaderNode(
     const MoonrayUsdShaderApi::NodeDiscoveryResult& discoveryResult)

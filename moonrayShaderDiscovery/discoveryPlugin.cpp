@@ -69,7 +69,7 @@ MoonrayDiscoveryPlugin::MoonrayDiscoveryPlugin()
     }
 }
 
-#if PXR_VERSION >= 2605
+#if PXR_VERSION >= 2603
 MoonrayUsdShaderApi::NodeDiscoveryResultVec
 MoonrayDiscoveryPlugin::DiscoverShaderNodes(const Context& context)
 #else
